@@ -53,7 +53,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: pin
-          options: username=xumi1993&repo=surfatt-iso&show_owner=true&theme=onedark&description_lines_count=2
+          options: username=tomoatt&repo=surfatt&show_owner=true&theme=onedark&description_lines_count=2
           path: profile/surfatt.svg
           token: ${{ secrets.README_STATS_TOKEN }}
 
